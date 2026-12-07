@@ -6,7 +6,7 @@
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.profalexandrezamboni.specgate/spec-gate)
 [![SpecGate Status](https://specgate.profalexandrezamboni.workers.dev/api/v1/badge.svg?verdict=PASS&bump=MINOR)](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo)
 
-Clone or use this template to block unannounced breaking OpenAPI 3.x changes (including AI coding agent PRs from Claude Code, Cursor, GitHub Copilot, and OpenAI Codex), calculate exact Semantic Versioning (`MAJOR`, `MINOR`, `PATCH`) bumps, and generate cryptographic **SOC 2 CC8.1 Change Management** evidence in under 60 seconds.
+Clone or use this template to block unannounced breaking OpenAPI 3.x changes (including AI coding agent PRs from Claude Code, Cursor, GitHub Copilot, and OpenAI Codex), calculate exact Semantic Versioning (`MAJOR`, `MINOR`, `PATCH`) bumps, and export native OASIS **SARIF v2.1.0** alerts in under 60 seconds (100% Free & Open-Source, MIT).
 
 - **Zero-Click Live OpenAPI Auto-Demo:** [https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo](https://specgate.profalexandrezamboni.workers.dev/?demo=specgate&utm_source=github_repo)
 - **Official GitHub Marketplace Action (`v1.2.0`):** [SpecGate on GitHub Marketplace](https://github.com/marketplace/actions/specgate-openapi-json-schema-breaking-change-gate-semver-calculator)
